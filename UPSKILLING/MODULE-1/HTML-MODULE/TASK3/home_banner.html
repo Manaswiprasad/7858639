@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentaa Sandbox | Home</title>
+    
+    <style>
+        /* General Page Layout */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #ffffff;
+            color: #333333;
+            margin: 40px auto;
+            max-width: 900px;
+            padding: 0 20px;
+            line-height: 1.6;
+        }
+
+        /* Branding and Navigation Header */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 1.4rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            color: #000000;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: #3366cc;
+            text-decoration: underline;
+            font-size: 1.1rem;
+        }
+
+        nav ul li a:hover {
+            color: #1133aa;
+        }
+
+        /* TASK 3: Welcome Banner Box (Light Blue) */
+        #welcomeBanner {
+            background-color: #d2e4ee; /* Soft blue background */
+            border-left: 5px solid #3366cc; /* Blue vertical accent bar */
+            padding: 30px 40px;
+            text-align: left; 
+            margin-bottom: 40px;
+        }
+
+        #welcomeBanner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #222222;
+        }
+
+        #welcomeBanner p {
+            font-size: 1.05rem;
+            color: #444444;
+            margin-bottom: 10px;
+        }
+
+        /* Reusable Highlight Class (Sandy background block) */
+        .highlight {
+            background-color: #f7e1cb; 
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Courier, monospace; 
+            color: #553311;
+        }
+
+        /* Lower Content Section Styling */
+        h2 {
+            font-size: 1.3rem;
+            color: #111111;
+            margin-bottom: 15px;
+        }
+
+        .content-paragraph {
+            font-size: 1.05rem;
+            color: #444444;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agentaa.</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <div id="welcomeBanner">
+            <h1>Welcome Back, Peer Innovator!</h1>
+            <p>Your student dashboard is fully loaded. You are currently in the <span class="highlight">agenta testing sandbox</span> environment.</p>
+            
+            <p style="color: #b25566; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 15px;">
+                Special Learning Offer: <span style="font-weight: normal; text-transform: none; color: #444444; letter-spacing: 0;">Our next community hackathon opens for early registration today.</span>
+            </p>
+        </div>
+
+        <section id="home-content">
+            <h2>Project Progress Update</h2>
+            <p class="content-paragraph">
+                We are currently practicing core layout architecture. This paragraph uses the <span class="highlight">highlight class</span> to show how easily classes can be reused across different sections of the same page.
+            </p>
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Integrated Layout</title>
+    <link rel="stylesheet" href="bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-dark">
+
+    <nav class="navbar navbar-expand-md navbar-dark bg-primary shadow-sm py-3 mb-5">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                cognizant <span class="fw-normal text-white-50 small ms-1">| Hackathon Portal</span>
+            </a>
+
+            <button 
+                class="navbar-toggler border-0" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#hackathonNavbar" 
+                aria-controls="hackathonNavbar" 
+                aria-expanded="false" 
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="hackathonNavbar">
+                <ul class="navbar-nav me-auto mb-3 mb-md-0 mt-3 mt-md-0 ms-md-3">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-white text-opacity-75">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-white text-opacity-75">Contact</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input 
+                        class="form-control me-2 bg-white bg-opacity-10 border-white border-opacity-25 text-white placeholder-white-50" 
+                        type="search" 
+                        placeholder="Search tracks..." 
+                        aria-label="Search"
+                    >
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container d-none d-md-block d-lg-flex justify-content-between align-items-center bg-dark bg-gradient border border-secondary text-white p-3 rounded mb-4 shadow-sm">
+        <div class="mb-3 mb-lg-0">
+            <span class="badge bg-success me-2">Active Node</span>
+            <strong class="text-info">Cluster Engine Diagnostics:</strong>
+            <span class="text-white-50 small ms-2">All verification sandboxes are successfully listening on port 5500.</span>
+        </div>
+        <div class="d-flex gap-2">
+            <span class="small text-muted border border-secondary px-2 py-1 rounded">d-none (Mobile)</span>
+            <span class="small text-muted border border-secondary px-2 py-1 rounded">d-md-block (Tablet)</span>
+            <span class="small text-muted border border-secondary px-2 py-1 rounded">d-lg-flex (Desktop)</span>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        
+        <h2 class="text-center text-primary fw-bold">
+            Welcome To HACKATHON 2K27!!!
+        </h2>
+
+        <p class="text-center text-muted lead mt-4">
+            Innovation is the key to Success!!!
+        </p>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2">Live Track Leaderboard (.bg-gradient + Dark Context)</h4>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card bg-dark text-white border border-secondary shadow-sm">
+                    <div class="card-header bg-primary bg-gradient text-white fw-bold py-3 border-0">
+                        Rank #1: Cyberdyne Systems
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="text-white-50 small text-uppercase">Track Segment</h6>
+                        <h4 class="text-white mb-3">AI Deep-Learning Optimization</h4>
+                        <p class="card-text text-muted small mb-0">Currently holding top tier evaluation velocities with a validation pipeline metric rendering accuracy flags at 99.4% cluster performance speed.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-dark text-white border border-secondary shadow-sm">
+                    <div class="card-header bg-success bg-gradient text-white fw-bold py-3 border-0">
+                        Rank #2: Nebula Tech Solutions
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="text-white-50 small text-uppercase">Track Segment</h6>
+                        <h4 class="text-white mb-3">Serverless Mesh Clusters</h4>

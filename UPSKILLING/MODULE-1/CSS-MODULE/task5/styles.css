@@ -1,0 +1,92 @@
+/* ==========================================================================
+   GLOBAL BASE STYLES
+   ========================================================================== */
+body {
+    /* Set Inter as the primary body font with sans-serif as a fallback */
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    padding: 40px 20px;
+}
+
+.content-wrapper {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   HEADER & TITLE TYPOGRAPHY
+   ========================================================================== */
+.hero-section {
+    /* Centers the entire text block in the header */
+    text-align: center; 
+    margin-bottom: 40px;
+}
+
+.category-tag {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600; /* Bold weight for tags */
+    
+    /* Transforms text to ALL CAPS for a modern UI badge look */
+    text-transform: uppercase; 
+    
+    /* Adds breathing room between individual letters */
+    letter-spacing: 1.5px; 
+    color: #4f46e5;
+}
+
+.main-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 42px; /* Large, eye-catching font size */
+    font-weight: 700; /* Extra bold for strong visual hierarchy */
+    color: #0f172a;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.tagline {
+    font-size: 18px;
+    font-weight: 400;
+    
+    /* Line-height controls vertical spacing between text lines */
+    line-height: 1.6; 
+    color: #64748b;
+}
+
+/* ==========================================================================
+   DESCRIPTION & BODY TEXT TYPOGRAPHY
+   ========================================================================== */
+.description-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 16px;
+}
+
+.body-text {
+    font-size: 16px;
+    font-weight: 400;
+    
+    /* Crucial for readability: standard body text should be between 1.5 and 1.7 */
+    line-height: 1.7; 
+    color: #334155;
+    margin-bottom: 20px;
+}
+
+.disclaimer-text {
+    font-size: 14px;
+    
+    /* Slants the text for secondary notes or disclaimers */
+    font-style: italic; 
+    font-weight: 400;
+    color: #e11d48; /* Red warning tint */
+}

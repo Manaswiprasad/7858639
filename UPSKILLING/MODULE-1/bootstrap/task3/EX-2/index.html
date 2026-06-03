@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Integrated Layout</title>
+    
+    <link rel="stylesheet" href="bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+    <div class="container my-5">
+        
+        <h2 class="text-center text-primary fw-bold">
+            Welcome To HACKATHON 2K27!!!
+        </h2>
+        <p class="text-center text-muted lead">
+            Innovation is the key to Success!!!
+        </p>
+
+        <h4 class="mt-6 mb-4 text-secondary border-bottom pb-2">3-Column Grid</h4>
+        <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="bg-primary text-white p-4 text-center rounded shadow-sm">
+                    Left Section
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="bg-success text-white p-4 text-center rounded shadow-sm">
+                    Center Section 
+                </div>
+            </div>
+            <div class="col-12 col-md-12 col-lg-4">
+                <div class="bg-warning text-dark p-4 text-center rounded shadow-sm">
+                    Right Section
+                </div>
+            </div>
+        </div>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2"> Sidebar & Content Layout</h4>
+        <div class="row g-3">
+            <div class="col-md-3">
+                <div class="bg-light p-3 border rounded h-100">
+                    <h5>Sidebar Links</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="#" class="nav-link ps-0">Dashboard</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link ps-0">Rules</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link ps-0">Schedules</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-9">
+                <div class="bg-white p-3 border rounded h-100">
+                    <h5>Main Content Area</h5>
+                    <p>This workspace layout scales dynamically alongside your sidebar element.</p>
+                </div>
+            </div>
+        </div>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2">3. Four-Column Equal Layout</h4>
+        <div class="row g-4">
+            <div class="col-sm-3">
+                <div class="bg-info-subtle p-3 text-center border rounded">Quad 1</div>
+            </div>
+            <div class="col-sm-3">
+                <div class="bg-info-subtle p-3 text-center border rounded">Quad 2</div>
+            </div>
+            <div class="col-sm-3">
+                <div class="bg-info-subtle p-3 text-center border rounded">Quad 3</div>
+            </div>
+            <div class="col-sm-3">
+                <div class="bg-info-subtle p-3 text-center border rounded">Quad 4</div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <button class="btn btn-dark px-4 shadow-sm" data-bs-toggle="collapse" data-bs-target="#demo">
+                Toggle System Status
+            </button>
+        </div>
+
+        <div class="collapse mt-3" id="demo">
+            <div class="card card-body text-center shadow-sm max-width-auto">
+                Bootstrap JavaScript Plugin Working Successfully! All layouts merged smoothly.
+            </div>
+        </div>
+
+    </div>
+
+    <script src="bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

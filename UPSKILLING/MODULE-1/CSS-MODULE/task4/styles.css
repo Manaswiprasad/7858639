@@ -1,0 +1,29 @@
+/* 1. BODY BACKGROUND & FALLBACK */
+body {
+    /* Solid Dark Blue Fallback Color */
+    background-color: #102a43; 
+    
+    /* Simple Background Image */
+    background-image: url('https://images.unsplash.com/photo-1541535650810-10d26f5c2ab3?w=500');
+    background-size: cover;
+    
+    color: #ffffff; /* Makes all standard text white */
+}
+
+/* 2. LINEAR GRADIENT HEADER */
+.gradient-header {
+    /* Transitions smoothly from dark blue to lighter blue */
+    background: linear-gradient(to right, #0b1d33, #243b53);
+    padding: 20px;
+    text-align: center;
+}
+
+/* 3. RGBA BACKGROUND COLOR */
+.alert-box {
+    margin: 20px;
+    padding: 15px;
+    
+    /* Red background at 20% opacity. Text stays solid white! */
+    background-color: rgba(255, 0, 0, 0.2); 
+    border: 1px solid red;
+}

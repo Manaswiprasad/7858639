@@ -1,0 +1,3 @@
+HEX vs. RGBA
+HEX (#ffffff): A 6-character hexadecimal value representing Red, Green, and Blue. Perfect for solid layout sections, text colors, and strict brand identity guidelines.
+RGBA (rgba(0, 0, 0, 0.5)): Stands for Red, Green, Blue, and Alpha. The Alpha channel accepts a decimal number between 0 (completely see-through) and 1 (completely solid).

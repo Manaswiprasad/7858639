@@ -1,0 +1,6 @@
+Group Properties Predictably
+Don't just throw properties into a selector randomly. Pick a structure and stick to it. A common industry standard is:
+Positioning (position, display, z-index)
+Box Model (width, height, padding, margin, border)
+Typography (font-size, color, text-align)
+Visuals & Misc (background, box-shadow, transition)

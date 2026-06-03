@@ -1,0 +1,94 @@
+/* ==========================================================================
+   1. UNIVERSAL SELECTOR (*)
+   Resets default browser margins and padding, ensuring consistent layout.
+   = */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   2. ELEMENT SELECTOR (body)
+   Styles the core document wrapper across the entire application.
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   3. ID SELECTOR (#mainHeader)
+   Targets the unique main banner section on the page.
+   ========================================================================== */
+#mainHeader {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#mainHeader h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   4. CLASS SELECTOR (.eventCard)
+   Defines reusable component styles for individual event containers.
+   ========================================================================== */
+.demo-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.eventCard {
+    background-color: #ffffff;
+    border-left: 5px solid #007BFF;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ==========================================================================
+   5. GROUPING SELECTOR (h3, p)
+   Applies general spacing rules to both headers and text elements concurrently.
+   ========================================================================== */
+h3, p {
+    margin-bottom: 12px;
+}
+
+h3 {
+    color: #2a5298;
+    font-size: 20px;
+}
+
+p {
+    color: #4b4f56;
+    font-size: 15px;
+}
+
+/* ==========================================================================
+   Reusable Component Styles (CTA Button)
+   ========================================================================== */
+.cta-button {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: #007BFF;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}

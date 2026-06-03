@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentaa Sandbox | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onbeforeunload="return 'Are you sure you want to leave your registration unfinished?';">
+
+    <header>
+        <h1>Agentaa.</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="help.html" target="_blank">Help Center</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="welcomeBanner">
+            <h1>Welcome Back, Peer Innovator!</h1>
+            <p>Need support on system architecture bottlenecks inside the <span class="highlight">agenta testing sandbox</span>?</p>
+            <p id="offerText">Special Learning Offer: First 10 sandbox workspace submissions receive direct mentor assistance.</p>
+        </div>
+
+        <section id="contact">
+            <h2>Event Registration Form</h2>
+            <p class="content-paragraph">Residents can use the fields below to register for upcoming community events and request assistance.</p>
+
+            <form id="regForm" onsubmit="return false;">
+                <label for="userName">Full Name:</label>
+                <input type="text" id="userName" name="userName" placeholder="Enter your full name" autofocus required>
+
+                <label for="phone">Phone Number (10 digits):</label>
+                <input type="text" id="phone" name="phone" placeholder="1234567890" required
+                       onblur="this.style.border = (/^\d{10}$/.test(this.value) || this.value=='') ? '' : '2px solid #b25566';">
+
+                <label for="userEmail">Email Address:</label>
+                <input type="email" id="userEmail" name="userEmail" placeholder="username@example.com" required>
+
+                <label for="eventDate">Preferred Event Date:</label>
+                <input type="date" id="eventDate" name="eventDate" required>
+
+                <label for="eventType">Select Event Track:</label>
+                <select id="eventType" name="eventType" required
+                        onchange="document.getElementById('feeValue').textContent = this.value === 'hackathon' ? '$0.00 (Free)' : (this.value === 'prototyping' ? '$49.00' : '$25.00');">
+                    <option value="" disabled selected>-- Choose an Innovation Track --</option>
+                    <option value="hackathon">Community Sprint Hackathon</option>
+                    <option value="prototyping">Rapid Prototyping Workshop</option>
+                    <option value="design">Human-Centric Design Seminar</option>
+                </select>
+                <p>Track Admission Fee: <span id="feeValue" class="price-highlight">Choose a track...</span></p>
+
+                <label for="comments">Additional Notes / System Obstacles:</label>
+                <textarea id="comments" name="comments" rows="4" placeholder="Any specific requirements or team project details?"
+                          oninput="document.getElementById('charCount').textContent = 'Characters typed: ' + this.value.length;"></textarea>
+                <div id="charCount" class="counter-label">Characters typed: 0</div>
+
+                <label>Event Badge Preview (Double-Click Image to Enlarge):</label>
+                <div class="badge-container">
+                    <img id="badgeImg" src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=400&q=80" 
+                         alt="Badge" title="Double Click Me"
+                     ondblclick="window.open(this.src, '_blank', 'width=600,height=400');">      
+                </div>
+
+                <button type="button" onclick="document.getElementById('formOutput').innerHTML = '<strong>Success!</strong> Registration details captured inside the sandbox system.'; document.getElementById('formOutput').style.display = 'block';">
+                    Submit Registration
+                </button>
+                
+                <output id="formOutput"></output>
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>

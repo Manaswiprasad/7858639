@@ -1,0 +1,93 @@
+/* ==========================================================================
+   GLOBAL SETTINGS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    /* Crucial: Includes padding and borders within the element's total width/height */
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    padding: 40px 20px;
+}
+
+.layout-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   THE BOX MODEL IN ACTION (.eventCard)
+   ========================================================================== */
+.eventCard {
+    background-color: #ffffff;
+    
+    /* 1. BORDER: The structural frame around the content */
+    border: 2px solid #007BFF;
+    border-radius: 6px;
+    
+    /* 2. PADDING: Pushes text AWAY from the inner edge of the border (Breathing room inside) */
+    padding: 20px;
+    
+    /* 3. MARGIN: Pushes neighbor elements AWAY from the outside of the border (Breathing room outside) */
+    margin-bottom: 30px;
+}
+
+.eventCard h3 {
+    margin-bottom: 8px;
+    color: #007BFF;
+}
+
+/* ==========================================================================
+   FORM FIELD STYLING (Border vs Outline)
+   ========================================================================== */
+.submission-form input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc; /* Subtle permanent border */
+    border-radius: 4px;
+    /* Removes default browser styling so our custom outline can shine */
+    outline: none; 
+}
+
+/* :focus applies when a user clicks inside the input field */
+.submission-form input:focus {
+    /* 4. OUTLINE: Draws an accent line OUTSIDE the border without shifting elements */
+    outline: 3px solid #ff9500; 
+}
+
+/* ==========================================================================
+   LAYOUT CONTROL COMPARISON
+   ========================================================================== */
+.demo-boxes {
+    margin-top: 40px;
+}
+
+.box {
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #e2e8f0;
+    text-align: center;
+    border-radius: 4px;
+}
+
+/* Hides the element, but it still takes up physical space on the screen */
+.box-hidden {
+    visibility: hidden; 
+}
+
+/* Destroys the box from the layout completely. Neighbors move up to fill the gap. */
+.box-none {
+    display: none; 
+}
+
+.box-visible {
+    background-color: #4cd964;
+    color: white;
+}

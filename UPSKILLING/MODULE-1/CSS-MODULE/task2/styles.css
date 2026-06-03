@@ -1,0 +1,62 @@
+/*Page Layout & Wrapper Style */
+.demo-container {
+    max-width: 600px;
+    margin: 50px auto;
+    text-align: center;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+
+/* 
+   Global Component: Call-To-Action (CTA) Buttons
+   */
+
+/**
+ * Style for the primary main CTA button.
+ * Used on landing pages and hero sections to drive user conversion.
+ */
+.cta-button {
+    /* Display & Positioning */
+    display: inline-block;
+    
+    /* Box Model (Spacing & Size) */
+    padding: 12px 24px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 4px;
+    
+    /* Typography */
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    
+    /* Visuals & Colors */
+    background-color: #007BFF;
+    color: #FFFFFF;
+    box-shadow: 0 4px 6px rgba(0, 123, 255, 0.15);
+    
+    /* Transitions for smooth UX */
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease;
+    cursor: pointer;
+}
+
+/**
+ * Hover state for the main CTA button.
+ * Darkens the background slightly and adds a subtle lift effect.
+ */
+.cta-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 12px rgba(0, 123, 255, 0.2);
+}
+
+/**
+ * Active (click) state for the main CTA button.
+ * Provides tactile press feedback to the user.
+ */
+.cta-button:active {
+    background-color: #004085;
+    transform: translateY(1px);
+    box-shadow: 0 2px 4px rgba(0, 123, 255, 0.1);
+}

@@ -1,0 +1,20 @@
+1. UNIVERSAL SELECTOR (*)
+- Scope: Every element on the page.
+- Primary Use Case: Setting 'box-sizing: border-box' and clearing browser default padding/margins.
+
+2. ELEMENT SELECTOR (e.g., body, p, h1)
+- Scope: Broadest natural HTML target.
+- Primary Use Case: Setting fundamental document foundations (base text fonts, standard spacing).
+
+3. CLASS SELECTOR (e.g., .eventCard, .cta-button)
+- Scope: Multiple targeted elements across multiple layout areas.
+- Primary Use Case: Production standard for UI patterns, components, layout boxes, utilities. Highly scalable.
+
+4. ID SELECTOR (e.g., #mainHeader, #sidebar)
+- Scope: One unique element strictly per single HTML file.
+- Primary Use Case: Landmark sections or persistent layout engines. Avoid excessive use as it overrides everything else.
+
+5. GROUPING SELECTOR (e.g., h1, h2, h3, p)
+- Scope: Saves lines of code by matching multiple criteria simultaneously.
+- Primary Use Case: Ensuring identical uniform spacing properties or fonts without duplication.
+

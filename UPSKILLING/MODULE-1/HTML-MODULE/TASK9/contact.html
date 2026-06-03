@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentaa Sandbox | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onbeforeunload="return 'Are you sure you want to leave your registration unfinished?';"
+      onload="if(localStorage.getItem('preferredTrack')) { 
+                var savedTrack = localStorage.getItem('preferredTrack');
+                document.getElementById('eventType').value = savedTrack;
+                document.getElementById('feeValue').textContent = savedTrack === 'hackathon' ? '0.00 (Free)' : (savedTrack === 'prototyping' ? '49.00' : '25.00');
+              }">
+
+    <header>
+        <h1>Agentaa.</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="help.html" target="_blank">Help Center</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <div id="welcomeBanner">
+            <h1>Welcome Back, Peer Innovator!</h1>
+            <p>Need support on system architecture bottlenecks inside the <span class="highlight">agenta testing sandbox</span>?</p>
+            <p id="offerText">Special Learning Offer: First 10 sandbox workspace submissions receive direct mentor assistance.</p>
+        </div>
+
+        <section id="contact-workspace">
+            <h2>Event Registration Form</h2>
+            <p class="section-intro">Residents can use the fields below to register for upcoming community events and request assistance.</p>
+
+            <form id="regForm" onsubmit="return false;">
+                
+                <div class="input-group">
+                    <label for="userName">Full Name:</label>
+                    <input type="text" id="userName" name="userName" placeholder="Enter your full name" autofocus required>
+                </div>
+
+                <div class="input-group">
+                    <label for="phone">Phone Number (10 digits):</label>
+                    <input type="text" id="phone" name="phone" placeholder="1234567890" required
+                           onblur="this.style.border = (/^\d{10}$/.test(this.value) || this.value=='') ? '' : '2px solid #b25566';">
+                </div>
+
+                <div class="input-group">
+                    <label for="userEmail">Email Address:</label>
+                    <input type="email" id="userEmail" name="userEmail" placeholder="username@example.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="eventDate">Preferred Event Date:</label>
+                    <input type="date" id="eventDate" name="eventDate" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="eventType">Select Event Track:</label>
+                    <select id="eventType" name="eventType" required
+                            onchange="document.getElementById('feeValue').textContent = this.value === 'hackathon' ? '0.00 (Free)' : (this.value === 'prototyping' ? '49.00' : '25.00'); localStorage.setItem('preferredTrack', this.value);">
+                        <option value="" disabled selected>-- Choose an Innovation Track --</option>
+                        <option value="hackathon">Community Sprint Hackathon</option>
+                        <option value="prototyping">Rapid Prototyping Workshop</option>
+                        <option value="design">Human-Centric Design Seminar</option>
+                    </select>
+                    <p class="fee-display-wrapper">Track Admission Fee: <span id="feeValue" class="price-highlight">Choose a track...</span></p>
+                </div>
+
+                <div class="input-group">
+                    <label for="comments">Additional Notes / System Obstacles:</label>
+                    <textarea id="comments" name="comments" rows="4" placeholder="Any specific requirements or team project details?"
+                              oninput="document.getElementById('charCount').textContent = 'Characters typed: ' + this.value.length;"></textarea>
+                    <div id="charCount" class="counter-label">Characters typed: 0</div>
+                </div>
+
+                <div class="badge-block">
+                    <label>Event Badge Preview (Double-Click Image to Enlarge):</label>
+                    <div class="badge-container">
+                        <img id="badgeImg" src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=400&q=80" 
+                             alt="Badge" title="Double Click Me"
+                             ondblclick="this.style.transform = (this.style.transform === 'scale(1.15)') ? 'scale(1)' : 'scale(1.15)';">
+                    </div>
+                </div>
+
+                <div class="geolocation-card">
+                    <h3>Hub Location Finder</h3>
+                    <p class="geo-info-text">Locate your closest physical workspace hub by matching hardware coordinates.</p>
+                    <button type="button" class="geo-action-btn" onclick="
+                        var consoleOutput = document.getElementById('geoOutput');
+                        consoleOutput.style.display = 'block';
+                        consoleOutput.innerHTML = 'Establishing device socket link...';
+                        navigator.geolocation.getCurrentPosition(
+                            function(position) {
+                                consoleOutput.innerHTML = '<strong>Coordinates Mapped:</strong> Latitude ' + position.coords.latitude.toFixed(4) + '° | Longitude ' + position.coords.longitude.toFixed(4) + '°';
+                            },
+                            function(error) {
+                                if (error.code === 1) { consoleOutput.innerHTML = '<strong>Access Denied:</strong> Location services are blocked by browser permissions.'; }
+                                else if (error.code === 3) { consoleOutput.innerHTML = '<strong>Timeout:</strong> Fetch window expired while fetching location hardware parameters.'; }
+                                else { consoleOutput.innerHTML = '<strong>Hardware Error:</strong> Position data unavailable.'; }
+                            },
+                            { enableHighAccuracy: true, timeout: 20000, maximumAge: 0 }
+                        );
+                    ">
+                        Find Nearby Events
+                    </button>
+                    <div id="geoOutput" class="geo-terminal-output"></div>
+                </div>
+
+                <div class="control-actions">
+                    <button type="button" class="btn-submit" onclick="document.getElementById('formOutput').innerHTML = '<strong>Success!</strong> Registration details captured inside the sandbox system.'; document.getElementById('formOutput').style.display = 'block';">
+                        Submit Registration
+                    </button>
+                    
+                    <button type="button" class="btn-clear" onclick="localStorage.clear(); sessionStorage.clear(); document.getElementById('eventType').selectedIndex = 0; document.getElementById('feeValue').textContent = 'Choose a track...';">
+                        Clear Preferences
+                    </button>
+                </div>
+                
+                <output id="formOutput" class="alert-success-box"></output>
+            </form>
+        </section>
+
+        <section id="gallery-section">
+            <h2>Community Events Image Gallery</h2>
+            <p class="section-intro">Review operational snapshots gathered across our dynamic development sprints.</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item"><div class="image-placeholder"></div><p>Kickoff assembly mapping out prototype requirements.</p></div>
+                <div class="gallery-item"><div class="image-placeholder"></div><p>Structuring interface blocks with user-centric wireframes.</p></div>
+                <div class="gallery-item"><div class="image-placeholder"></div><p>Teams comparing schema validations before checkpoint syncs.</p></div>
+                <div class="gallery-item"><div class="image-placeholder"></div><p>Receiving feedback on logic pathways from the review desk.</p></div>
+                <div class="gallery-item"><div class="image-placeholder"></div><p>Compiling style adjustments and classes under rapid environments.</p></div>
+                <div class="gallery-item"><div class="image-placeholder"></div><p>Delivering final demonstrations before the platform deadline freeze.</p></div>
+            </div>
+        </section>
+
+        <section id="video-invite">
+            <h2>Video Invite with Media Events</h2>
+            <p class="section-intro">Watch a short event promo video before starting your next sprint window.</p>
+            
+            <div class="video-container-box">
+                <video controls poster="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80"
+                       oncanplay="document.getElementById('videoStatus').textContent = 'Status: Video ready to play!';">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support video playback formats.
+                </video>
+                <p id="videoStatus" class="video-alert">Status: Loading video layout assets...</p>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

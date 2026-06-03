@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Button Groups & Toggles</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light p-5">
+
+    <div class="container bg-white p-5 rounded shadow-sm" style="max-width: 600px;">
+        <h2 class="mb-4 text-dark border-bottom pb-3">Button Groups & Toggles</h2>
+
+        <div class="mb-5">
+            <h5 class="text-secondary mb-3">1. Basic Button Group (`.btn-group`)</h5>
+            <p class="text-muted small">Combines a series of buttons into a single line.</p>
+            
+            <div class="btn-group" role="group" aria-label="Basic example">
+                <button type="button" class="btn btn-primary">Left</button>
+                <button type="button" class="btn btn-primary">Middle</button>
+                <button type="button" class="btn btn-primary">Right</button>
+            </div>
+        </div>
+
+        <div class="mb-5">
+            <h5 class="text-secondary mb-3">2. Mixed Colors & Outlines</h5>
+            
+            <div class="btn-group" role="group" aria-label="Mixed color example">
+                <button type="button" class="btn btn-danger">Delete</button>
+                <button type="button" class="btn btn-warning">Warning</button>
+                <button type="button" class="btn btn-outline-success">Success</button>
+            </div>
+        </div>
+
+        <div class="mb-5">
+            <h5 class="text-secondary mb-3">3. Checkbox Toggle Buttons</h5>
+            <p class="text-muted small">Standard HTML checkboxes styled perfectly as individual, independent toggle buttons.</p>
+            
+            <div class="d-flex gap-2">
+                <input type="checkbox" class="btn-check" id="btn-check" autocomplete="off">
+                <label class="btn btn-primary" for="btn-check">Single Toggle</label>
+
+                <input type="checkbox" class="btn-check" id="btn-check-outline" autocomplete="off">
+                <label class="btn btn-outline-secondary" for="btn-check-outline">Outline Toggle</label>
+            </div>
+        </div>
+
+        <div>
+            <h5 class="text-secondary mb-3">4. Checkbox Button Group</h5>
+            <p class="text-muted small">Placing checkbox toggles inside a <code>.btn-group</code> allows users to select multiple options seamlessly in a single unified bar.</p>
+
+            <div class="btn-group" role="group" aria-label="Basic checkbox toggle button group">
+                <input type="checkbox" class="btn-check" id="btncheck1" autocomplete="off">
+                <label class="btn btn-outline-primary" for="btncheck1">Bold</label>
+
+                <input type="checkbox" class="btn-check" id="btncheck2" autocomplete="off">
+                <label class="btn btn-outline-primary" for="btncheck2">Italic</label>
+
+                <input type="checkbox" class="btn-check" id="btncheck3" autocomplete="off">
+                <label class="btn btn-outline-primary" for="btncheck3">Underline</label>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

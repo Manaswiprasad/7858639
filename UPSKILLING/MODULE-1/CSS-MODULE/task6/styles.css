@@ -1,0 +1,62 @@
+/* ==========================================================================
+   1. LINK STYLING (The 4 Interactive States)
+   ========================================================================== */
+
+/* State 1: Default unvisited link */
+a:link {
+    color: #007BFF;
+    text-decoration: none; /* Removes default underline */
+}
+
+/* State 2: Visited link */
+a:visited {
+    color: #6f42c1; /* Changes color to show it was clicked before */
+}
+
+/* State 3: Hover state (Mouse over link) */
+a:hover {
+    color: #0056b3;
+    text-decoration: underline; /* Adds underline back on hover */
+}
+
+/* State 4: Active state (The exact moment of clicking) */
+a:active {
+    color: #ff3b30; /* Brief red flash when clicked */
+}
+
+
+/* ==========================================================================
+   2. NAVBAR LIST STYLING (Removing Bullets)
+   ========================================================================== */
+.navbar ul {
+    list-style-type: none; /* Removes the bullet points completely */
+    background-color: #222222;
+    padding: 15px;
+}
+
+.navbar li {
+    display: inline;       /* Displays list items horizontally side-by-side */
+    margin-right: 20px;    /* Adds spacing between the menu items */
+}
+
+.navbar a:link, 
+.navbar a:visited {
+    color: #ffffff;        /* Keeps navigation links solid white */
+}
+
+
+/* ==========================================================================
+   3. CONTENT LIST STYLING (Custom Bullets & Spacing)
+   ========================================================================== */
+.task-list {
+    list-style-type: square;     /* Changes round bullets to square blocks */
+    list-style-position: outside; /* Keeps bullets neatly aligned in their own column */
+    margin: 20px 0;
+    padding-left: 20px;          /* Pushes list inwards so outside bullets are visible */
+}
+
+.task-list li {
+    margin-bottom: 12px;         /* Adds vertical breathing room between items */
+    padding-left: 4px;           /* Minor gap between the bullet and the text */
+    color: #333333;
+}

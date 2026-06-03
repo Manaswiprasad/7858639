@@ -1,0 +1,8 @@
+The 4 Properties to Remember:
+font-weight: Controls thickness (400 is regular text, 700 is bold).
+
+text-transform: Quickly changes text casing (uppercase, lowercase, or capitalize) via code instead of rewriting your HTML content.
+
+letter-spacing: Changes horizontal spacing between letters. Essential for clean headers.
+
+line-height: Changes vertical spacing between text lines. Increasing this value is the easiest way to make reading long paragraphs comfortable.

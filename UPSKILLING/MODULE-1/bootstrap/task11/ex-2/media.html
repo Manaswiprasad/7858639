@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Integrated Layout</title>
+    <link rel="stylesheet" href="bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-dark">
+
+    <nav class="navbar navbar-expand-md navbar-dark bg-primary shadow-sm py-3 mb-5">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                cognizant <span class="fw-normal text-white-50 small ms-1">| Hackathon Portal</span>
+            </a>
+
+            <button 
+                class="navbar-toggler border-0" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#hackathonNavbar" 
+                aria-controls="hackathonNavbar" 
+                aria-expanded="false" 
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="hackathonNavbar">
+                <ul class="navbar-nav me-auto mb-3 mb-md-0 mt-3 mt-md-0 ms-md-3">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-white text-opacity-75">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-white text-opacity-75">Contact</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input 
+                        class="form-control me-2 bg-white bg-opacity-10 border-white border-opacity-25 text-white placeholder-white-50" 
+                        type="search" 
+                        placeholder="Search tracks..." 
+                        aria-label="Search"
+                    >
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        
+        <h2 class="text-center text-primary fw-bold">
+            Welcome To HACKATHON 2K27!!!
+        </h2>
+
+        <p class="text-center text-muted lead mt-4">
+            Innovation is the key to Success!!!
+        </p>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2">
+            Typography Utilities
+        </h4>
+        <div class="bg-white p-4 border rounded shadow-sm">
+            <h1 class="display-4 text-primary">INNOVATION</h1>
+            <p class="lead">Innovation helps us create the future.</p>
+            <p class="text-muted">Innovators are the real builders of the future.</p>
+            <p class="fw-bold mb-0">Innovating the way we think and work.</p>
+        </div>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2">
+            Flex Card Layout
+        </h4>
+        <div class="card shadow-sm p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h5>AI Innovation Track</h5>
+                    <p class="mb-0 text-muted">Build Future Technologies</p>
+                </div>
+                <button class="btn btn-primary">
+                    Register
+                </button>
+            </div>
+        </div>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2">Centered Content </h4>
+        <div class="row justify-content-center align-items-center bg-white border rounded shadow-sm py-5" style="min-height: 195px;">
+            <div class="col-10 col-sm-6 col-md-4">
+                <div class="bg-primary text-white p-4 text-center rounded border border-primary shadow">
+                    <h5 class="mb-2 fw-semibold">Engineered Alignment Hub</h5>
+                    <p class="small text-white-50 mb-0">The best way to predict the future is to invent it.</p>
+                </div>
+            </div>
+        </div>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2">2. Responsive 3-Column Grid</h4>
+        <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="bg-white border-top border-primary border-3 p-4 text-center rounded shadow-sm">
+                    <span class="fw-bold text-primary">Digital Strategy</span>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="bg-white border-top border-success border-3 p-4 text-center rounded shadow-sm">
+                    <span class="fw-bold text-success">Cloud Solutions</span>
+                </div>
+            </div>
+            <div class="col-12 col-md-12 col-lg-4">
+                <div class="bg-white border-top border-warning border-3 p-4 text-center rounded shadow-sm">
+                    <span class="fw-bold text-warning">IoT Systems</span>
+                </div>
+            </div>
+        </div>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2">Sidebar & Content Layout</h4>
+        <div class="row g-3">
+            
+            <div class="col-md-3">
+                
+                <div class="bg-white p-3 border rounded shadow-sm mb-3">
+                    <h5 class="text-primary border-bottom pb-2">Navigation</h5>
+                    <div class="nav flex-column nav-pills gap-1" id="hackathonTabs" role="tablist" aria-orientation="vertical">
+                        <button class="nav-link active text-start small fw-semibold" id="pane-overview-tab" data-bs-toggle="pill" data-bs-target="#pane-overview" type="button" role="tab" aria-selected="true">
+                            Overview
+                        </button>
+                        <button class="nav-link text-start small fw-semibold" id="pane-guidelines-tab" data-bs-toggle="pill" data-bs-target="#pane-guidelines" type="button" role="tab" aria-selected="false">
+                            Project Guidelines
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm w-100 bg-white border">
+                    <img src="elon.webp" class="card-img-top" alt="profile" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Hackathon Participant</h5>
+                        <p class="card-text small text-muted">Exploring innovation through technology.</p>
+                        <button class="btn btn-primary btn-sm w-100 fw-bold">View Profile</button>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="col-md-9">
+                <div class="bg-white p-4 border rounded shadow-sm h-100 tab-content" id="hackathonTabsContent">
+                    
+                    <div class="tab-pane fade show active" id="pane-overview" role="tabpanel" aria-labelledby="pane-overview-tab">
+                        <h5 class="text-primary mb-2">Hackathon Tracks & Documentation</h5>
+                        <p class="text-muted small mb-0">This workspace scales gracefully directly beside your navigation tree components. Use it to map agile processes, track evaluation benchmarks, and sync development sprints.</p>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="pane-guidelines" role="tabpanel" aria-labelledby="pane-guidelines-tab">
+                        <h5 class="text-primary mb-2">Project Execution Guidelines</h5>
+                        <p class="text-muted small mb-0">Ensure your team pushes source modules cleanly before deadlines. Deliverables require validation architecture, containerized microservice profiles, and complete test suites mapped against requirements metrics.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2">Featured Keynote Speaker</h4>
+        <div class="d-flex align-items-start bg-white p-4 rounded border shadow-sm">
+            <img src="elon.webp" class="flex-shrink-0 me-3 rounded border" alt="Elon Musk" style="width: 90px; height: 90px; object-fit: cover;">
+            <div>
+                <h5 class="mt-0 text-primary fw-bold">Elon Musk — Chief Designer & Aerospace Engineer</h5>
+                <p class="text-dark fw-semibold small mb-1">International Space Hall of Fame Inductee (2014)</p>
+                <p class="mb-0 text-muted small">
+                    As the founder and lead designer of SpaceX, Musk has revolutionized the landscape of commercial spaceflight by pioneering reusable launch vehicles like the Falcon 9 and Dragon spacecraft. His disruptive approach successfully drove down orbital deployment costs, built the first privately funded liquid-fueled systems to reach orbit, and re-energized global development in multi-planetary infrastructure.
+                </p>
+            </div>
+        </div>
+
+        <h4 class="mt-5 mb-3 text-secondary border-bottom pb-2">4. Four-Column Equal Layout</h4>
+        <div class="row g-3">
+            <div class="col-sm-3">
+                <div class="bg-white p-3 text-center border-start border-info border-3 rounded shadow-sm">
+                    <strong class="text-primary small">Ideation</strong>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="bg-white p-3 text-center border-start border-info border-3 rounded shadow-sm">
+                    <strong class="text-primary small">Prototyping</strong>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="bg-white p-3 text-center border-start border-info border-3 rounded shadow-sm">
+                    <strong class="text-primary small">Development</strong>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="bg-white p-3 text-center border-start border-info border-3 rounded shadow-sm">
+                    <strong class="text-primary small">Testing</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <button class="btn btn-primary px-4 shadow-sm fw-semibold" data-bs-toggle="collapse" data-bs-target="#demo">
+                Toggle System Status
+            </button>
+        </div>
+
+        <div class="collapse mt-3" id="demo">
+            <div class="card card-body text-center shadow-sm border-0 bg-white p-3 mx-auto" style="max-width: 600px;">
+                <span class="text-success fw-bold">● System Verification Operational:</span>
+                <span class="small text-muted">Bootstrap JavaScript components and brand styles rendered successfully.</span>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

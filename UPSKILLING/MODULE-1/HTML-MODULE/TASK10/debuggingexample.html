@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Debugging Example</title>
+
+</head>
+<body>
+<h2>Debug Demo</h2>
+<p id="demo">Open DevTools to Debug</p>
+<button onclick="test()">Run Script</button>
+
+<script>
+function test(){
+let x = parseInt(prompt("Enter x:"));
+let y = parseInt(prompt("Enter y:"));
+console.log(x);
+console.log(y);
+let total=x+y;
+console.log("X Value:",x);
+console.log("Y Value:",y);
+console.log("Total:",total);
+document.getElementById("demo").innerHTML="Total = "+total;
+debugger;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Box Model & Layout Control</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="layout-container">
+        
+        <div class="eventCard">
+            <h3>Hackathon Project Submission</h3>
+            <p>Ensure your repository is public and includes a working README file before submitting.</p>
+        </div>
+
+        <form class="submission-form">
+            <label for="teamName">Team Name:</label>
+            <input type="text" id="teamName" placeholder="Enter team name...">
+            
+            <label for="projectUrl">Project URL:</label>
+            <input type="url" id="projectUrl" placeholder="https://...">
+        </form>
+
+        <div class="demo-boxes">
+            <div class="box box-hidden">Invisible Box (visibility: hidden)</div>
+            <div class="box box-none">This won't even show up</div>
+            <div class="box box-visible">Normal Neighbor Box</div>
+        </div>
+
+    </main>
+
+</body>
+</html>

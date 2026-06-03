@@ -1,0 +1,67 @@
+/* ==========================================================================
+   PAGE STRUCTURAL LAYOUT
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    padding: 40px 20px;
+}
+
+.table-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+/* ==========================================================================
+   TABLE CORE STYLES
+   ========================================================================== */
+.admin-table {
+    width: 100%;
+    
+    /* Crucial: Fuses double cell borders into a single crisp line */
+    border-collapse: collapse; 
+    
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden; /* Cleanly clips background colors to the border radius */
+}
+
+/* ==========================================================================
+   HEADER & CELL STYLING (th / td)
+   ========================================================================== */
+/* Styled together for shared structural traits */
+.admin-table th, 
+.admin-table td {
+    border: 1px solid #e2e8f0; /* Soft grey border */
+    padding: 14px 16px;        /* Balanced inside breathing room */
+    text-align: center;        /* Horizontally centers text within cells */
+}
+
+/* Distinct Header properties */
+.admin-table th {
+    background-color: #1e293b; /* Dark slate anchor background */
+    color: #ffffff;            /* White text for sharp contrast */
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Distinct Body Cell properties */
+.admin-table td {
+    font-size: 14px;
+    color: #475569;
+}
+
+/* ==========================================================================
+   ZEBRA STRIPING (Pseudo-selector)
+   ========================================================================== */
+/* Targets every second row automatically to vastly improve readability */
+.admin-table tbody tr:nth-child(even) {
+    background-color: #f1f5f9; /* Soft tint for alternating rows */
+}
